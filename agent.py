@@ -150,13 +150,13 @@ while True:
         if not state.next:
             break
         
-        # print("\n", "-"*60)
-        # print("Subject: ", res["subject"])
-        # print("Body: ", res["body"])
-        # print("\n", "-"*60)
+        print("\n", "-"*60)
+        print("Subject: ", res["subject"])
+        print("Body: ", res["body"])
+        print("\n", "-"*60)
         
 
-        feedback = input("""Type "yes" to send the email or provide the feedback: """)
+        feedback = input("""Type "yes" to send the mail or provide the feedback: """)
         res = final_graph.invoke(
                 Command(resume=feedback),
                 config=config
